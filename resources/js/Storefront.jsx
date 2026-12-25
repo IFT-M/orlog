@@ -14,11 +14,11 @@ import { CartProvider } from './context/CartContext';
 createRoot(document.getElementById('app')).render(
     <StrictMode>
         <CartProvider>
-            <App />
+
         </CartProvider>
     </StrictMode>
 );
-export default function App() {
+export default function Storefront() {
     const { addItem } = useCart();
     const [categories, setCategories] = useState([]);
     const [watches, setWatches] = useState([]);
@@ -289,7 +289,7 @@ export default function App() {
                                 Filosofie
                             </p>
                             <h2 className="mt-3 font-serif-editorial text-4xl leading-tight">
-                                Proporții temperate, fără logosuri stridente.
+                                Proporții temperate, fără logo-uri stridente.
                             </h2>
                         </div>
                         <p className="text-sm leading-relaxed text-[#CFC6B8]">
