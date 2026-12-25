@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.font-serif-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Ascunde scrollbar-ul pe bara de categorii pe mobil */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
